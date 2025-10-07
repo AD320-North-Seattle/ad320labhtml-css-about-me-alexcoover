@@ -1,0 +1,23 @@
+body {
+    background-color: rgb(41, 43, 47);
+}
+
+h1 {
+    color:rgb(255, 81, 0);
+}
+
+section {
+    text-align: center;
+    color:coral
+}
+p {
+    margin-inline: 25em;
+}
+.hobbies {
+    color:rgb(255, 177, 10)
+}
+#list {
+    color:rgb(255, 81, 0);
+    margin-inline: 35em;
+
+}
